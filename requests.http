@@ -1,0 +1,38 @@
+### IntelliJ HTTP Client examples
+GET http://localhost:8080/api/info
+
+###
+POST http://localhost:8080/api/customers
+Content-Type: application/json
+
+{"firstName":"John","lastName":"Smith","email":"john@example.com"}
+
+###
+GET http://localhost:8080/api/customers
+
+###
+GET http://localhost:8080/api/customers?name=John
+
+###
+GET http://localhost:8080/api/customers/1
+
+###
+PUT http://localhost:8080/api/customers/1
+Content-Type: application/json
+
+{"firstName":"John","lastName":"Brown","email":"john@example.com"}
+
+###
+DELETE http://localhost:8080/api/customers/1
+
+###  404 example
+GET http://localhost:8080/api/customers/999
+
+###  400 example
+POST http://localhost:8080/api/customers
+Content-Type: application/json
+
+{"firstName":"","lastName":"X","email":"not-an-email"}
+
+###
+GET http://localhost:8080/api/customers/statistics
