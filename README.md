@@ -33,6 +33,6 @@ curl -i localhost:8080/api/customers/999     # 404
 See the `doc/` folder.
 
 ## Pull Requests
-- Statistics endpoint (partner -> me): PR_LINK_1
-- Statistics endpoint (me -> partner): PR_LINK_2
+- Statistics endpoint (partner -> me): https://github.com/Siialitski71669/First-Java-CRUD-REST/pull/2 (merged)
+
 
